@@ -14,8 +14,13 @@ export default function Autor() {
       <ul className="obras">
         {autor.obras.map((o) => (
           <li key={o.titulo} className="cartao obra">
-            <strong>{o.titulo}</strong>
-            <span>{o.ano}</span>
+            <details name="sinopses-obras">
+              <summary className="obra-cabecalho">
+                <span>{o.titulo}</span>
+                <span className="obra-ano">{o.ano}</span>
+              </summary>
+              <p className="sinopse-obra">{o.sinopse}</p>
+            </details>
           </li>
         ))}
       </ul>
